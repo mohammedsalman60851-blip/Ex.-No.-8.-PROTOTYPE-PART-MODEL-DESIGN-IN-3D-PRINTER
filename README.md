@@ -52,8 +52,8 @@
 <img width="1148" height="705" alt="image" src="https://github.com/user-attachments/assets/47342489-657f-47dc-8503-f88e3fed97bc" />
 
 
-### Name: PRIYADHARSHINI J
-### Register Number: 212224230210
+### Name: Mohammed salman J
+### Register Number: 212225040250
 
 ## RESULT:
 ###   Thus a prototype of the given part model is developed using 3D Printer.
